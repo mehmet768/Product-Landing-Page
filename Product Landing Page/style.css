@@ -1,0 +1,372 @@
+/* ======================================
+           🎨 Renk Ayarları - Buradan Değiştirin
+           ====================================== */
+:root {
+    --ana-renk: #2563eb;
+    /* Ana renk */
+    --koyu-renk: #1e40af;
+    /* Koyu ton */
+    --ikincil-renk: #f97316;
+    /* Vurgu/rengi */
+    --arkaplan: #f0f4f8;
+    /* Açık arka plan */
+    --metin-rengi: #1f2937;
+    /* Ana yazı rengi */
+    --beyaz: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: var(--metin-rengi);
+    background-color: var(--arkaplan);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==================== Karşılama Alanı ==================== */
+
+.hero {
+    color: var(--beyaz);
+    padding: 100px 20px;
+    text-align: center;
+    background: url("images/banner.png");
+    background-repeat: no-repeat;
+    background-position: center 30%;
+    background-size: cover;
+    height: auto;
+    width: 100%;
+
+
+}
+
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: var(--ikincil-renk);
+    color: var(--beyaz);
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn-ters {
+    background: transparent;
+    color: var(--beyaz);
+    border: 2px solid var(--beyaz);
+}
+
+/* ==================== Ortak Bölüm ==================== */
+
+section {
+    padding: 60px 20px;
+}
+
+.bolum-baslik {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    color: var(--metin-rengi);
+}
+
+/* ==================== Özellikler ==================== */
+
+.ozellikler {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.ozellik-kart {
+    background: var(--beyaz);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.ozellik-kart:hover {
+    transform: translateY(-8px);
+
+}
+
+
+.ozellik-kart h3 {
+    margin: 15px 0;
+    color: var(--ana-renk);
+}
+
+/* ==================== Ürünler & Resim Alanı ==================== */
+
+.urunler-alani {
+    background: #eef2f7;
+}
+
+.urun-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.urun-kart {
+    background: var(--beyaz);
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.urun-kart:hover {
+    transform: translateY(-8px);
+}
+
+.urun-kart.ozel {
+    border: 3px solid var(--ikincil-renk);
+    transform: scale(1.05);
+}
+
+/* 📸 Ürün Resim Alanı - buradan resim değiştirin */
+.urun-resim {
+    width: 100%;
+    height: 400px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    font-size: 0.95rem;
+    overflow: hidden;
+}
+
+.urun-resim img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.urun-etiket {
+    display: inline-block;
+    background: var(--ikincil-renk);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.urun-aciklama {
+    font-size: 0.95rem;
+    color: #4b5563;
+    margin: 10px 0;
+}
+
+.urun-fiyat {
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: var(--ana-renk);
+    margin: 15px 0;
+}
+
+/* ==================== Yorumlar ==================== */
+
+.yorumlar-alani {
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+}
+
+.yorum-kart {
+    background: var(--beyaz);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.yildiz {
+    color: var(--ikincil-renk);
+    margin-top: 10px;
+}
+
+/* ==================== SSS ==================== */
+/*Akordion Kapsayıcı */
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Akordion Öğesi */
+
+.accordion-item {
+    background-color: #232428;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.accordion-item:hover {
+    border-color: #444;
+}
+
+/*Soru Başlığı */
+.accordion-header {
+    width: 100%;
+    padding: 20px 24px;
+    background-color: transparent;
+    color: #ffffff;
+    border: none;
+    text-align: left;
+    font-size: 1.05rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+.accordion-header:hover {
+    background-color: #222;
+}
+
+/*Ok işareti */
+.accordion-icon {
+    font-size: 1.4rem;
+    transition: transform 0.3s ease;
+    color: #888;
+}
+
+
+.accordion-item.active .accordion-icon {
+    transform: rotate(45deg);
+    color: #fff;
+}
+
+/*Cevap İçeriği */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    background-color: #151515;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 300px;
+}
+
+.accordion-text {
+    padding: 0 24px 20px 24px;
+    color: #bbbbbb;
+    line-height: 1.7;
+    font-size: 0.98rem;
+}
+
+/* ==================== 📋 Sipariş & Forum ==================== */
+.form-alani {
+    background: var(--beyaz);
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--metin-rengi);
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: none;
+    border-color:var(--ana-renk);
+}
+
+textarea{
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+/* ==================== Son Çağrı ==================== */
+
+.son-cagri{
+background:url("./images/alt-banner.png");
+background-position: center 10%;
+background-size: cover;
+background-repeat: no-repeat;
+color: var(--beyaz);
+text-align: center;
+width: 100%;
+background-attachment: fixed;
+height: 300px;
+}
+
+.son-cagri h2{
+    margin-top: 50px;
+}
+/* ==================== Alt Bilgi ==================== */
+
+footer{
+    background: var(--metin-rengi);
+    color: #d1d5db;
+    padding: 40px;
+    text-align: center;
+}
